@@ -1,0 +1,2 @@
+# proj_660-lawconnect---legal-services-management-platform
+A comprehensive multi-tenant platform connecting lawyers and law firms with potential clients. The system enables law firms to list their services, receive leads, and manage appointment bookings. Each firm operates with an isolated backend featuring a client portal for case tracking, administrative dashboard for managing office operations, cases, m
